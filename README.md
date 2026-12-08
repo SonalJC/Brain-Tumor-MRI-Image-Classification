@@ -58,10 +58,12 @@ streamlit run app.py
 ## Output
 
 ### 1. Prediction Output
-![Prediction](images/output.png)
+![Prediction](images/prediction1.png)
+![Prediction](images/prediction2.png)
+![Prediction](images/prediction3.png)
 
 ### 2. Streamlit Application
-![Streamlit App](images/prediction.png)
+![Streamlit App](images/output1.png)
 
 ##  Project Structure
 
