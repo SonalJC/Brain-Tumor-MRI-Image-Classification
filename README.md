@@ -57,6 +57,11 @@ streamlit run app.py
 
 ## Output
 
+### 1. Prediction Output
+![Prediction](images/Screenshot 2026-12-08 152821.png)
+
+### 2. Streamlit Application
+![Streamlit App](images/Screenshot 2026-12-08 152627.png)
 
 ##  Project Structure
 
