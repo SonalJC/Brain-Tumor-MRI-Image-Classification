@@ -59,8 +59,8 @@ streamlit run app.py
 
 ### 1. Prediction Output
 ![Prediction](images/prediction1.png)
-![Prediction](images/prediction2.png)
-![Prediction](images/prediction3.png)
+[Prediction](images/prediction2.png)
+[Prediction](images/prediction3.png)
 
 ### 2. Streamlit Application
 ![Streamlit App](images/output1.png)
