@@ -19,7 +19,7 @@ Evaluated on a held-out test set of 246 images.
 
 ![Confusion matrix](confusion_matrix.png)
 
-![Training curves](training_curves.png)
+![Training curves](graph.png)
 
 ## Key observations
 
