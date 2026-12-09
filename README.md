@@ -17,9 +17,9 @@ Evaluated on a held-out test set of 246 images.
 
 **Overall accuracy: 87.8% (216/246), macro F1: 0.88**
 
-![Confusion matrix](confusion_matrix.png)
+![Confusion matrix](images/confusion_matrix.png)
 
-![Training curves](graph.png)
+![Training curves](images/graph.png)
 
 ## Key observations
 
